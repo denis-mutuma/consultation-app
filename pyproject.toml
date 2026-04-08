@@ -1,0 +1,17 @@
+[project]
+name = "consultation-app"
+version = "0.1.0"
+description = "FastAPI backend for the consultation app"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "fastapi-clerk-auth>=0.0.7",
+    "openai>=1.0",
+    "python-dotenv>=1.0",
+    "pydantic>=2.0",
+    "sqlalchemy>=2.0",
+    "uvicorn>=0.30",
+]
+
+[tool.uv]
+package = false
